@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" viewBox="0 0 900 674" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Featured work: Self-hosted media hub (~490 tests, 5 Linux distros + ARM64, 46 issues, ADRs; private repo, case study coming soon); Security in depth; Agentic engineering workflow with Claude Code; Community &amp; events: GitHub Dev Days Córdoba and SalmorejoTech.">
+  <defs>
+    <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a221b"/><stop offset="0.5" stop-color="#0d120d"/><stop offset="1" stop-color="#060906"/>
+    </linearGradient>
+    <radialGradient id="screen" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0" stop-color="#0a1f0e"/><stop offset="0.6" stop-color="#061409"/><stop offset="1" stop-color="#020703"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0.6" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.6"/>
+    </radialGradient>
+    <linearGradient id="scanbar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1aff80" stop-opacity="0"/><stop offset="0.5" stop-color="#1aff80" stop-opacity="0.06"/><stop offset="1" stop-color="#1aff80" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.32"/>
+    </pattern>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.1" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="screenClip"><rect x="18" y="18" width="864" height="638" rx="16"/></clipPath>
+    <g id="bl-core">
+      <line x1="0" y1="-24" x2="0" y2="-28" stroke="#1aff80" stroke-width="1.2"/>
+      <circle cx="0" cy="-29.3" r="1.4" fill="#1aff80"/>
+      <rect x="-6" y="-25" width="12" height="11" rx="3.5" fill="#06150a" stroke="#1aff80" stroke-width="1.3"/>
+      <rect x="-4.2" y="-22" width="8.4" height="4.4" rx="1.6" fill="#0f3d22" stroke="#1aff80" stroke-width="0.6"/>
+      <rect x="-3" y="-20.8" width="1.6" height="1.9" fill="#b8ffd4"/>
+      <rect x="1.4" y="-20.8" width="1.6" height="1.9" fill="#b8ffd4"/>
+      <rect x="-4.5" y="-13.6" width="9" height="7" rx="2" fill="#06150a" stroke="#1aff80" stroke-width="1.3"/>
+      <line x1="-2" y1="-10.5" x2="2" y2="-10.5" stroke="#1aff80" stroke-width="0.8"/>
+    </g>
+    <style>
+      .mono { font-family: 'Courier New', Courier, monospace; }
+      .flicker { animation: flicker 7s infinite; }
+      .scan { animation: scan 7s linear infinite; }
+      .l { opacity:0; animation: show .01s linear forwards; }
+      .blink { animation: blink 1s step-end infinite; }
+      .beacon { animation: beacon 1.6s ease-in-out infinite; }
+      @keyframes show { to { opacity:1; } }
+      @keyframes blink { 0%,100% { opacity:1 } 50% { opacity:0 } }
+      @keyframes beacon { 0%,100% { opacity:1 } 50% { opacity:0.35 } }
+      @keyframes flicker { 0%,100% { opacity:1 } 41% { opacity:1 } 42% { opacity:0.94 } 43% { opacity:1 } 77% { opacity:1 } 77.5% { opacity:0.97 } 78% { opacity:1 } }
+      @keyframes scan { from { transform: translateY(-60px) } to { transform: translateY(684px) } }
+      
+      @media (prefers-reduced-motion: reduce) {
+        .l { animation:none; opacity:1; }
+        .flicker, .scan, .blink, .beacon { animation:none; }
+        .scan { opacity:0; }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="900" height="674" rx="26" fill="url(#bezel)"/>
+  <rect x="5" y="5" width="890" height="664" rx="22" fill="none" stroke="#2a382b" stroke-width="1"/>
+  <rect x="14" y="14" width="872" height="646" rx="19" fill="#020503" stroke="#0f2a17" stroke-width="2"/>
+  <g clip-path="url(#screenClip)">
+    <rect x="18" y="18" width="864" height="638" fill="url(#screen)"/>
+    <g class="flicker">
+      <g filter="url(#softglow)">
+        <circle cx="40" cy="35" r="4.5" fill="none" stroke="#1aff80" stroke-width="1.2"/>
+        <circle cx="56" cy="35" r="4.5" fill="none" stroke="#1aff80" stroke-width="1.2" stroke-opacity="0.6"/>
+        <circle cx="72" cy="35" r="4.5" fill="none" stroke="#1aff80" stroke-width="1.2" stroke-opacity="0.35"/>
+        <text x="450.0" y="39" text-anchor="middle" class="mono" fill="#1f8f57" font-size="12" letter-spacing="1">~/projects</text>
+        <text x="858" y="39" text-anchor="end" class="mono" fill="#1aff80" fill-opacity="0.45" font-size="9.5" letter-spacing="2">RGP-OS v2.6</text>
+      </g>
+      <line x1="18" y1="52" x2="882" y2="52" stroke="#1aff80" stroke-opacity="0.25" stroke-width="1"/>
+      <g class="l" style="animation-delay:0.10s"><text x="48" y="96" class="mono" font-size="22" font-weight="bold" fill="#d9ffe8" letter-spacing="2">FEATURED WORK</text><rect x="48" y="105" width="120" height="3" fill="#1aff80" fill-opacity="0.8"/></g>
+      <g class="l" style="animation-delay:0.30s"><text y="138" font-size="15" class="mono"><tspan x="48" fill="#1aff80">❯</tspan><tspan x="64" fill="#2ec27e">~</tspan><tspan x="82" fill="#b8ffd4">ls ~/projects --featured</tspan></text></g>
+      <rect x="40.0" y="158" width="400.0" height="259.0" rx="8" fill="#1aff80" fill-opacity="0.025" stroke="#1aff80" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="48.0" y="157" width="44" height="2" fill="#1aff80"/>
+      <rect x="460.0" y="158" width="400.0" height="259.0" rx="8" fill="#1aff80" fill-opacity="0.025" stroke="#1aff80" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="468.0" y="157" width="44" height="2" fill="#1aff80"/>
+      <g class="l" style="animation-delay:0.50s"><text x="58" y="192" class="mono" font-size="16" font-weight="bold" fill="#d9ffe8">▶ Self-hosted media hub</text></g>
+      <g class="l" style="animation-delay:0.60s"><text y="218.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">One web app that orchestrates a download</tspan></text></g>
+        <g class="l" style="animation-delay:0.68s"><text y="237.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">client and a Jellyfin media server behind a</tspan></text></g>
+        <g class="l" style="animation-delay:0.76s"><text y="256.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">single secure interface: search, queue, file</tspan></text></g>
+        <g class="l" style="animation-delay:0.84s"><text y="275.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">management, playback and push notifications.</tspan></text></g>
+        <g class="l" style="animation-delay:0.92s"><text y="294.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">Built solo in seven weeks.</tspan></text></g>
+      <g class="l" style="animation-delay:1.00s"><text y="319.0" font-size="13" class="mono"><tspan x="58.0" fill="#7dffb3" font-weight="bold">~490 tests</tspan><tspan x="143.8" fill="#2ec27e">·</tspan><tspan x="159.4" fill="#7dffb3" font-weight="bold">5 Linux distros + ARM64</tspan><tspan x="346.6" fill="#2ec27e">·</tspan><tspan x="362.2" fill="#7dffb3" font-weight="bold">46</tspan></text></g>
+        <g class="l" style="animation-delay:1.08s"><text y="338.0" font-size="13" class="mono"><tspan x="58.0" fill="#7dffb3" font-weight="bold">issues</tspan><tspan x="112.6" fill="#2ec27e">·</tspan><tspan x="128.2" fill="#7dffb3" font-weight="bold">ADRs</tspan></text></g>
+      <g class="l" style="animation-delay:1.16s"><rect x="58.0" y="355.0" width="68.4" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="67.0" y="371.0" class="mono" font-size="12" fill="#b8ffd4">FastAPI</text></g>
+      <g class="l" style="animation-delay:1.16s"><rect x="134.4" y="355.0" width="61.2" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="143.4" y="371.0" class="mono" font-size="12" fill="#b8ffd4">SQLite</text></g>
+      <g class="l" style="animation-delay:1.16s"><rect x="203.6" y="355.0" width="54.0" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="212.6" y="371.0" class="mono" font-size="12" fill="#b8ffd4">nginx</text></g>
+      <g class="l" style="animation-delay:1.16s"><rect x="265.6" y="355.0" width="90.0" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="274.6" y="371.0" class="mono" font-size="12" fill="#b8ffd4">Playwright</text></g>
+      <g class="l" style="animation-delay:1.16s"><text x="58" y="399" class="mono" font-size="12" fill="#1f8f57">[locked] Private repo · case study coming soon</text></g>
+      <g class="l" style="animation-delay:0.70s"><text x="478.0" y="192" class="mono" font-size="16" font-weight="bold" fill="#d9ffe8">▶ Security in depth</text></g>
+      <g class="l" style="animation-delay:0.80s"><text y="218.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">How I harden a self-hosted app before it</tspan></text></g>
+        <g class="l" style="animation-delay:0.88s"><text y="237.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">touches the internet: scrypt password hashing,</tspan></text></g>
+        <g class="l" style="animation-delay:0.96s"><text y="256.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">HMAC-signed SameSite=Strict cookies, per-IP</tspan></text></g>
+        <g class="l" style="animation-delay:1.04s"><text y="275.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">rate limiting, strict CSP, command-injection</tspan></text></g>
+        <g class="l" style="animation-delay:1.12s"><text y="294.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">validation and unprivileged read-only</tspan></text></g>
+        <g class="l" style="animation-delay:1.20s"><text y="313.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">containers.</tspan></text></g>
+      <g class="l" style="animation-delay:1.28s"><rect x="478.0" y="330.0" width="61.2" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="487.0" y="346.0" class="mono" font-size="12" fill="#b8ffd4">Python</text></g>
+      <g class="l" style="animation-delay:1.28s"><rect x="547.2" y="330.0" width="61.2" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="556.2" y="346.0" class="mono" font-size="12" fill="#b8ffd4">Docker</text></g>
+      <g class="l" style="animation-delay:1.28s"><rect x="616.4" y="330.0" width="54.0" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="625.4" y="346.0" class="mono" font-size="12" fill="#b8ffd4">OWASP</text></g>
+      <g class="l" style="animation-delay:1.28s"><text x="478.0" y="374" class="mono" font-size="12" fill="#1f8f57">[wip] Extracting it as a reusable module</text></g>
+      <rect x="40.0" y="437" width="400.0" height="195.0" rx="8" fill="#1aff80" fill-opacity="0.025" stroke="#1aff80" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="48.0" y="436" width="44" height="2" fill="#1aff80"/>
+      <rect x="460.0" y="437" width="400.0" height="195.0" rx="8" fill="#1aff80" fill-opacity="0.025" stroke="#1aff80" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="468.0" y="436" width="44" height="2" fill="#1aff80"/>
+      <g class="l" style="animation-delay:1.30s"><text x="58" y="471" class="mono" font-size="16" font-weight="bold" fill="#d9ffe8">▶ Agentic engineering workflow</text></g>
+      <g class="l" style="animation-delay:1.40s"><text y="497.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">Shipping real software with Claude Code</tspan></text></g>
+        <g class="l" style="animation-delay:1.48s"><text y="516.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">without losing control: spec → issues → small</tspan></text></g>
+        <g class="l" style="animation-delay:1.56s"><text y="535.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">verified commits → review → tests in Docker.</tspan></text></g>
+        <g class="l" style="animation-delay:1.64s"><text y="554.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">The agent writes code; the process decides</tspan></text></g>
+        <g class="l" style="animation-delay:1.72s"><text y="573.0" font-size="13" class="mono"><tspan x="58.0" fill="#2ec27e">what ships.</tspan></text></g>
+      <g class="l" style="animation-delay:1.80s"><rect x="58.0" y="590.0" width="97.2" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="67.0" y="606.0" class="mono" font-size="12" fill="#b8ffd4">Claude Code</text></g>
+      <g class="l" style="animation-delay:1.80s"><rect x="163.2" y="590.0" width="61.2" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="172.2" y="606.0" class="mono" font-size="12" fill="#b8ffd4">pytest</text></g>
+      <g class="l" style="animation-delay:1.80s"><rect x="232.4" y="590.0" width="111.6" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="241.4" y="606.0" class="mono" font-size="12" fill="#b8ffd4">GitHub Issues</text></g>
+      <g class="l" style="animation-delay:1.50s"><text x="478.0" y="471" class="mono" font-size="16" font-weight="bold" fill="#d9ffe8">▶ Community &amp; events</text></g>
+      <g class="l" style="animation-delay:1.60s"><text y="497.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">Planning talks and workshops to bring free</tspan></text></g>
+        <g class="l" style="animation-delay:1.68s"><text y="516.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">software and modern tooling to students in</tspan></text></g>
+        <g class="l" style="animation-delay:1.76s"><text y="535.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">Córdoba: GitHub Dev Days Córdoba (lead</tspan></text></g>
+        <g class="l" style="animation-delay:1.84s"><text y="554.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">organiser, Oct 2026) and SalmorejoTech (400+</tspan></text></g>
+        <g class="l" style="animation-delay:1.92s"><text y="573.0" font-size="13" class="mono"><tspan x="478.0" fill="#2ec27e">attendees).</tspan></text></g>
+      <g class="l" style="animation-delay:2.00s"><rect x="478.0" y="590.0" width="176.4" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="487.0" y="606.0" class="mono" font-size="12" fill="#b8ffd4">Aula de Software Libre</text></g>
+      <g class="l" style="animation-delay:2.00s"><rect x="662.4" y="590.0" width="97.2" height="22" rx="3" fill="#1aff80" fill-opacity="0.07" stroke="#1aff80" stroke-width="1"/><text x="671.4" y="606.0" class="mono" font-size="12" fill="#b8ffd4">Open Source</text></g>
+      <g transform="translate(814 157) scale(1.2)" filter="url(#softglow)">
+        <line x1="-2" y1="0" x2="-3" y2="8" stroke="#1aff80" stroke-width="1.4" stroke-linecap="round">
+          <animateTransform attributeName="transform" type="rotate" values="-25 -2 0; 20 -2 0; -25 -2 0" dur="1.4s" repeatCount="indefinite"/>
+        </line>
+        <line x1="2" y1="0" x2="3" y2="8" stroke="#1aff80" stroke-width="1.4" stroke-linecap="round">
+          <animateTransform attributeName="transform" type="rotate" values="20 2 0; -25 2 0; 20 2 0" dur="1.4s" repeatCount="indefinite"/>
+        </line>
+        <line x1="-4.5" y1="-6" x2="-7" y2="-1" stroke="#1aff80" stroke-width="1.3" stroke-linecap="round"/>
+        <line x1="4.5" y1="-6" x2="7" y2="-1" stroke="#1aff80" stroke-width="1.3" stroke-linecap="round"/>
+        <g transform="translate(0 6)"><use href="#bl-core" xlink:href="#bl-core"/></g>
+      </g>
+    </g>
+    <rect x="18" y="18" width="864" height="638" fill="url(#scanlines)" pointer-events="none"/>
+    <rect class="scan" x="18" y="0" width="864" height="60" fill="url(#scanbar)" pointer-events="none"/>
+    <rect x="18" y="18" width="864" height="638" fill="url(#vignette)" pointer-events="none"/>
+    <rect x="19" y="19" width="862" height="636" rx="15" fill="none" stroke="#1aff80" stroke-opacity="0.12" stroke-width="2" pointer-events="none"/>
+  </g>
+  <path d="M40 22 Q450 8 860 22 L860 34 Q450 22 40 34 Z" fill="#ffffff" fill-opacity="0.025" pointer-events="none"/>
+</svg>
