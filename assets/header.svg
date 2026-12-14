@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Rafael Girón Prats — Agentic software engineering · secure, tested, self-hosted systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#151a2e"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="win"><rect x="0" y="0" width="900" height="300" rx="14"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; }
+      .sans { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+      .prompt { fill:#9ece6a; font-size:15px; }
+      .path   { fill:#7aa2f7; font-size:15px; }
+      .cmd    { fill:#c0caf5; font-size:15px; }
+      .out    { fill:#a9b1d6; font-size:15px; }
+      .hl     { fill:#e0af68; }
+      .name   { fill:#ffffff; font-size:38px; font-weight:700; letter-spacing:-0.5px; }
+      .title  { fill:#565f89; font-size:13px; }
+      .l { opacity:0; animation: show .01s linear forwards; }
+      .l1{animation-delay:.3s}.l2{animation-delay:.9s}.l3{animation-delay:1.5s}
+      .l4{animation-delay:2.1s}.l5{animation-delay:2.7s}.l6{animation-delay:3.3s}.l7{animation-delay:3.9s}
+      .cursor { animation: blink 1s step-end infinite; animation-delay:4.4s; opacity:0; }
+      .sweep { animation: sweep 6s ease-in-out infinite; }
+      @keyframes show { to { opacity:1; } }
+      @keyframes blink { 0%,100% { opacity:1 } 50% { opacity:0 } }
+      @keyframes sweep { 0% { transform:translateX(-300px) } 100% { transform:translateX(1100px) } }
+      @media (prefers-reduced-motion: reduce) {
+        .l, .cursor { animation:none; opacity:1; }
+        .sweep { animation:none; opacity:0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect width="900" height="300" fill="url(#bg)"/>
+    <g stroke="#ffffff" stroke-opacity="0.035">
+      <path d="M0 80H900M0 120H900M0 160H900M0 200H900M0 240H900M0 280H900"/>
+      <path d="M100 38V300M200 38V300M300 38V300M400 38V300M500 38V300M600 38V300M700 38V300M800 38V300"/>
+    </g>
+    <rect width="900" height="38" fill="#0f1424"/>
+    <rect y="37" width="900" height="1" fill="#24283b"/>
+    <circle cx="22" cy="19" r="6" fill="#f7768e"/>
+    <circle cx="42" cy="19" r="6" fill="#e0af68"/>
+    <circle cx="62" cy="19" r="6" fill="#9ece6a"/>
+    <text x="450" y="24" text-anchor="middle" class="mono title">rafael@cordoba: ~ — zsh</text>
+    <rect class="sweep" x="0" y="38" width="220" height="262" fill="url(#glow)" opacity="0.18" transform="skewX(-20)"/>
+    <rect x="0" y="297" width="900" height="3" fill="url(#bar)"/>
+  </g>
+
+  <g class="sans">
+    <text x="860" y="112" text-anchor="end" class="name">Rafael Girón Prats</text>
+    <rect x="740" y="126" width="120" height="4" rx="2" fill="url(#bar)"/>
+    <text x="860" y="158" text-anchor="end" fill="#a9b1d6" font-size="16">Agentic software engineering</text>
+    <text x="860" y="181" text-anchor="end" fill="#a9b1d6" font-size="16">Secure · tested · self-hosted</text>
+    <text x="860" y="214" text-anchor="end" fill="#565f89" font-size="13">Computer Engineering @ Universidad de Córdoba · Spain</text>
+  </g>
+
+  <g class="mono">
+    <g class="l l1"><text x="28" y="78"><tspan class="prompt">❯</tspan><tspan class="path"> ~</tspan><tspan class="cmd"> whoami</tspan></text></g>
+    <g class="l l2"><text x="28" y="102" class="out">software engineer in training · <tspan class="hl">Linux</tspan> native</text></g>
+    <g class="l l3"><text x="28" y="134"><tspan class="prompt">❯</tspan><tspan class="path"> ~</tspan><tspan class="cmd"> cat stack.txt</tspan></text></g>
+    <g class="l l4"><text x="28" y="158" class="out">Python · FastAPI · Docker · <tspan class="hl">Claude Code</tspan></text></g>
+    <g class="l l5"><text x="28" y="190"><tspan class="prompt">❯</tspan><tspan class="path"> ~</tspan><tspan class="cmd"> pytest -q</tspan></text></g>
+    <g class="l l6"><text x="28" y="214" class="out"><tspan fill="#9ece6a">~490 passed</tspan> · 5 distros · arm64 ✓</text></g>
+    <g class="l l7"><text x="28" y="246"><tspan class="prompt">❯</tspan><tspan class="path"> ~</tspan><tspan class="cmd"> </tspan></text></g>
+    <rect class="cursor" x="60" y="232" width="9" height="18" fill="#c0caf5"/>
+  </g>
+</svg>
