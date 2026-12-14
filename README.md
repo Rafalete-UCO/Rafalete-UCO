@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rafael-gir%C3%B3n-prats-683a263b4"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/rafaelgironprats"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:rafaelgironprats2006@gmail.com"><img src="https://img.shields.io/badge/Email-1f2335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/C%C3%B3rdoba%2C%20Spain-24283b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Córdoba, Spain">
   <img src="https://img.shields.io/badge/Open%20to%20internships-2ea043?style=for-the-badge" alt="Open to internships">
